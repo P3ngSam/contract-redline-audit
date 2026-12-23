@@ -1,0 +1,34 @@
+{
+  "name": "contract-redline-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI that audits freelance SOWs, NDAs, and leases for 12 common red-flag clauses + outputs redline memos",
+  "type": "module",
+  "bin": {
+    "contract-redline-audit": "./bin/audit.mjs"
+  },
+  "scripts": {
+    "test": "node test/audit.test.mjs"
+  },
+  "keywords": [
+    "contract-review",
+    "nda",
+    "sow",
+    "freelance",
+    "legal-tech",
+    "redline",
+    "cli",
+    "zero-dependencies",
+    "privacy",
+    "local-first"
+  ],
+  "author": "P3ngSam (https://localstatement.p3ngsam.com/contract-check/)",
+  "license": "MIT",
+  "homepage": "https://localstatement.p3ngsam.com/contract-check/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/P3ngSaM/contract-redline-audit.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
